@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.c0ee5e8b.css",
-    "main.js": "/static/js/main.8388e805.js",
+    "main.js": "/static/js/main.a0f1141c.js",
     "static/js/6926.ad9c6c5a.chunk.js": "/static/js/6926.ad9c6c5a.chunk.js",
     "static/js/1427.30ee9aff.chunk.js": "/static/js/1427.30ee9aff.chunk.js",
     "static/js/7320.efaac7c5.chunk.js": "/static/js/7320.efaac7c5.chunk.js",
@@ -42,6 +42,7 @@
     "static/js/775.269eb2a6.chunk.js": "/static/js/775.269eb2a6.chunk.js",
     "static/js/7553.bf205e83.chunk.js": "/static/js/7553.bf205e83.chunk.js",
     "static/js/2871.11a89a28.chunk.js": "/static/js/2871.11a89a28.chunk.js",
+    "static/js/1023.942ae062.chunk.js": "/static/js/1023.942ae062.chunk.js",
     "static/js/5543.c3ff2d93.chunk.js": "/static/js/5543.c3ff2d93.chunk.js",
     "static/js/7531.d85d34df.chunk.js": "/static/js/7531.d85d34df.chunk.js",
     "static/js/2003.45a84007.chunk.js": "/static/js/2003.45a84007.chunk.js",
@@ -134,10 +135,10 @@
     "static/media/2024_Q3_spotlight.md": "/static/media/2024_Q3_spotlight.b3541d4c1a19e9109da4.md",
     "static/media/2024_Q4_spotlight.md": "/static/media/2024_Q4_spotlight.aa9f3949a9bc730cd71c.md",
     "main.c0ee5e8b.css.map": "/static/css/main.c0ee5e8b.css.map",
-    "main.8388e805.js.map": "/static/js/main.8388e805.js.map"
+    "main.a0f1141c.js.map": "/static/js/main.a0f1141c.js.map"
   },
   "entrypoints": [
     "static/css/main.c0ee5e8b.css",
-    "static/js/main.8388e805.js"
+    "static/js/main.a0f1141c.js"
   ]
 }
