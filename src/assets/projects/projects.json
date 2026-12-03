@@ -363,5 +363,15 @@
       "Define-XML",
       "CDISC CT"
     ]
+  },
+  {
+    "id": "PKNCA",
+    "name": "PKNCA",
+    "description": "An R package for automated, validated noncompartmental analysis (NCA) of pharmacokinetic data, supporting SDTM PP and ADaM ADPP workflows.",
+    "categories": [
+      "ADaM",
+      "SDTM",
+      "CDISC Library"
+    ]
   }
 ]

@@ -1,0 +1,46 @@
+{
+  "projectInfo": {
+    "projectName": "PKNCA",
+    "projectOwner": "Bill Denney (Human Predictions, LLC)",
+    "projectContact": [
+      "Bill Denney, wdenney@humanpredictions.com"
+    ],
+    "projectLandingPage": "https://pknca.com",
+    "projectRepository": "https://github.com/humanpred/pknca",
+    "programmingLanguage": [
+      "R"
+    ],
+    "openSourceLicense": [
+      "AGPL-3.0"
+    ],
+    "cdiscStandards": [
+      "SDTM",
+      "CDISC Library",
+      "ADaM"
+    ],
+    "agreeWithCdiscCodeOfEthics": true,
+    "projectMaturity": "Stable",
+    "user": [
+      "Data Manager",
+      "Programmer",
+      "Biostatistician",
+      "Study Designer"
+    ],
+    "logoUrl": "https://humanpred.github.io/pknca/reference/figures/pknca-hex.png"
+  },
+  "detailedDescription": {
+    "problem": "NCA is a core step in clinical pharmacology and in producing SDTM PP and ADaM ADPP data. It is often done in proprietary software or in hand-built scripts that are hard to validate and reproduce. Organizations need a transparent, auditable and validated way to do NCA that fits modern reproducible, open-source analysis workflows.",
+    "solution": "PKNCA provides a broadly-used, tested, and documented implementation of NCA in R. It supports automated, group-wise analysis of whole datasets, configurable business rules, unit assignment and conversion, and summary tables. It includes a validation vignette to support regulated use. It fits into tidyverse-style pipelines and CDISC-based data flows.",
+    "openSourceConsiderations": "Source is public on GitHub and distributed via CRAN. It uses AGPL-3.0. Development is open through GitHub issues and pull requests, with CI (R-CMD-check), code coverage reporting and a CII Best Practices badge. Dependencies are limited to CRAN packages (checkmate, dplyr, tidyr, nlme, etc.).",
+    "maintenanceModel": "Led by a primary maintainer with community contributions through GitHub. Releases go through CRAN, with automated testing with near 100% code coverage on every change.",
+    "projectSize": "Small to medium. About 1,800+ commits, from 12 human contributors (plus an automation bot and an AI-assisted coding account), and no compiled code.",
+    "contributors": "Bill Denney, Clare Buckeridge, Devon Bartlett, Natalie Sang, Kiranmai Ganji, Pavan Lomati, Gerardo Jose Rodriguez, Sridhar Duvvuri, plus community pull requests and issue reporters.",
+    "userDetails": "About 40,000+ CRAN downloads per year, and it is widely used in the pharmacometrics community with more than 100 peer-reviewed citations using the package.",
+    "preRequisites": "R (version 4.1 or greater), CRAN packages (checkmate, dplyr, digest, nlme, purrr, rlang, tidyr, tibble, lifecycle). Familiarity with PK and NCA concepts.",
+    "projectServiceOptions": "Community support through GitHub, documentation/training and consulting from the maintainer.",
+    "sponsors": "Human Predictions, LLC supports development.",
+    "goalsObjectives": "I. Strengthen CDISC alignment, including parameter naming per CDISC controlled terminology and easier SDTM PC/PP import and export.\nII. Keep validation documentation current for regulated environments.\nIII. Grow the contributor base.",
+    "communications": "GitHub issues for bugs and feature requests, the pkgdown site (humanpred.github.io/pknca) and CRAN vignettes.",
+    "additionalInformation": "Citation: Denney W, Duvvuri S, Buckeridge C (2015), “Simple, Automatic Noncompartmental Analysis: The PKNCA R Package,” Journal of Pharmacokinetics and Pharmacodynamics 42(1), doi:10.1007/s10928-015-9432-2.\nCRAN: https://CRAN.R-project.org/package=PKNCA"
+  }
+}
