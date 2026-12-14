@@ -24,7 +24,7 @@
       "Study Designers",
       "Clinical Data Managers"
     ],
-    "logoUrl": ""
+    "logoUrl": "./logo.png"
   },
   "detailedDescription": {
     "problem": "Clinical trial setup and study design management traditionally involves extensive manual data entry and configuration across multiple systems. The process of uploading USDM (Unified Study Data Model) files to OSB (Open Study Builder) platforms requires hours of manual work, is prone to human error, and lacks standardization. Study teams often struggle with inconsistent data mapping, validation errors, and time-consuming manual processes that delay study initiation. There is a critical need for automated tools that can seamlessly bridge CDISC standards with modern clinical trial management platforms.",
