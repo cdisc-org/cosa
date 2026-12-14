@@ -26,7 +26,7 @@
       "Clinical programmers",
       "Study data managers"
     ],
-    "logoUrl": ""
+    "logoUrl": "./logo.png"
   },
   "detailedDescription": {
     "problem": "Clinical teams need dependable ways to express protocol and study activities as structured metadata that can drive automation across design, build, and analysis. Today, mappings between planned activities and CDISC biomedical concepts within the Unified Study Data Model (USDM) is done manually, which is hard to replicate,  audit, and scale. This slows study startup,increases rework, and limits the ability  to standardize processes.",

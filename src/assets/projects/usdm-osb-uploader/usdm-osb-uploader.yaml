@@ -19,7 +19,7 @@ projectInfo:
   - Clinical Programmers
   - Study Designers
   - Clinical Data Managers
-  logoUrl: 
+  logoUrl: ./logo.png
 detailedDescription:
   problem: >-
     Clinical trial setup and study design management traditionally involves extensive

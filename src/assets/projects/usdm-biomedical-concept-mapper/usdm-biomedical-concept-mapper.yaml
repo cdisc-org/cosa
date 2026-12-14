@@ -20,7 +20,7 @@ projectInfo:
   - Clinical standards leads
   - Clinical programmers
   - Study data managers
-  logoUrl:
+  logoUrl: ./logo.png
 detailedDescription:
   problem: >-
     Clinical teams need dependable ways to express protocol and study activities as
